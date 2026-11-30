@@ -32,7 +32,8 @@
       "notes": "El banner de consola vuelve a salir aunque esté la carpeta original de qbx_radialmenu u otro recurso con provide."
     },
     "vera-qbox-idcard": {
-      "version": "0.9.3"
+      "version": "0.10.3",
+      "notes": "Con Qbox se pueden volver a crear personajes: qbx_core pedía el DNI a qbx_idcard y fallaba."
     },
     "vera-qbox-inventory": {
       "version": "1.8.0",
